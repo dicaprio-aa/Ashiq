@@ -16,3 +16,6 @@ body:has(#intro){overflow:hidden}.stage h1{bottom:calc(50svh - 7.55vw);transitio
 .poster.trend{background:linear-gradient(155deg,#041614 42%,#00bc89 49%,#07322b 50%,#00110f 63%)}
 .poster.movie{background:repeating-linear-gradient(105deg,#150506,#ac2228 20%,#31080a 21%)}
 @media(max-width:700px){.poster{font-size:10vw}}
+
+.whatsapp-link{display:inline-block;color:#d9ff8f;font-weight:700;padding-block:8px;text-decoration:underline;text-underline-offset:4px}
+.whatsapp-link:hover{color:#fff}
